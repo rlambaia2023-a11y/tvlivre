@@ -8,7 +8,7 @@ const PAGINA_RESERVA = '<!doctype html><meta charset="utf-8"><meta http-equiv="r
 let HTML = PAGINA_RESERVA;
 // Módulos extras (pasta extras/ do repositório): ficam fora da página principal e entram nela na hora
 // de entregar, logo depois do hls.js. Vêm do mesmo commit da página, com reserva no bucket.
-const EXTRAS = ["controles.js", "minhalista.js", "girar.js"];
+const EXTRAS = ["controles.js", "minhalista.js"];
 const extras: Record<string, string> = {};
 async function baixarDoRepo(caminho: string): Promise<{ texto: string; origem: string } | null> {
   try {
