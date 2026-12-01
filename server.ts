@@ -2,13 +2,13 @@
 // 1) do arquivo ao lado (testes no computador); 2) do GitHub, presa ao commit TL_HTML_REF;
 // 3) da última cópia guardada no bucket, se o GitHub não responder. Assim o código do Railway
 // fica pequeno e a página não precisa vir embutida nele. Os módulos da pasta extras/ seguem o mesmo caminho.
-const HTML_REF = Bun.env.TL_HTML_REF || "1a0c8da6a98ab29f99b638775a7263d8a0dc01e6";
+const HTML_REF = Bun.env.TL_HTML_REF || "51d9b9258fe8525989efdc70b313c12cb76725ce";
 const HTML_URL = "https://raw.githubusercontent.com/rlambaia2023-a11y/tvlivre/" + HTML_REF + "/index.html";
 const PAGINA_RESERVA = '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="5"><title>Tela Livre</title><body style="background:#0b0f14;color:#e9edf2;font:24px system-ui;display:grid;place-items:center;height:100vh;margin:0">Ligando a TV… a página abre sozinha em instantes.</body>';
 let HTML = PAGINA_RESERVA;
 // Módulos extras (pasta extras/ do repositório): ficam fora da página principal e entram nela na hora
 // de entregar, logo depois do hls.js. Vêm do mesmo commit da página, com reserva no bucket.
-const EXTRAS = ["controles.js", "minhalista.js"];
+const EXTRAS = ["controles.js", "minhalista.js", "girar.js"];
 const extras: Record<string, string> = {};
 async function baixarDoRepo(caminho: string): Promise<{ texto: string; origem: string } | null> {
   try {
