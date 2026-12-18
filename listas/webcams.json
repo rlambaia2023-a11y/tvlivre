@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T13:04:09Z",
+ "atualizado": "2026-12-18T19:52:39Z",
  "fonte": "Transmissões ao vivo públicas do YouTube",
  "grupos": [
   {
@@ -7,14 +7,24 @@
    "nome": "Brasil",
    "cams": [
     {
+     "v": "1-cH9mKikAc",
+     "t": "SBGR LIVE 4K - Aeroporto Internacional de Guarulhos AO VIVO - GRU Airport",
+     "ch": "SBGR LIVE"
+    },
+    {
+     "v": "4Da135L8a-Y",
+     "t": "AO VIVO - TRIPLO AEROPORTO com CAROL e EDU - CONGONHAS, GUARULHOS e VIRACOPOS 18/12/26",
+     "ch": "Golf Oscar Romeo® Aviação"
+    },
+    {
      "v": "dagh0b2SiHM",
      "t": "🔴 AO VIVO: Arraial do Cabo AGORA 🇧🇷 | Praia em Tempo Real 🟢🟡",
      "ch": "Pontal NeTv - Internet 100% Fibra"
     },
     {
-     "v": "fp2lkgDW-VA",
-     "t": "SBGR LIVE 4K - Aeroporto Internacional de Guarulhos AO VIVO - GRU Airport",
-     "ch": "SBGR LIVE"
+     "v": "XQ9MBlM0kCU",
+     "t": "Balneário Camboriú ao vivo - Avenida Atlântica",
+     "ch": "CLIMA BC Brazil"
     },
     {
      "v": "JcQoKSXE2lw",
@@ -27,19 +37,9 @@
      "ch": "Homes in Rio"
     },
     {
-     "v": "XQ9MBlM0kCU",
-     "t": "Balneário Camboriú ao vivo - Avenida Atlântica",
-     "ch": "CLIMA BC Brazil"
-    },
-    {
      "v": "0hVntpzzJH4",
      "t": "TREM AO VIVO EMBÚ GUAÇÚ SP BRASIL",
      "ch": "TRAIN CAM  BRASIL"
-    },
-    {
-     "v": "Tldo8RNCT-0",
-     "t": "🔴 PARAGUAI AO VIVO | CIUDAD DEL ESTE | TRÂNSITO E MOVIMENTO NA FRONTEIRA",
-     "ch": "TRANSMISSÃO AO VIVO CIDADE"
     },
     {
      "v": "-FCGfMPCJXY",
@@ -47,39 +47,24 @@
      "ch": "Barra da Lagoa Online"
     },
     {
-     "v": "v5Y6WsD577M",
-     "t": "Guarujá ao vivo - Hotel Palmar - Enseada, posto 11 2026",
-     "ch": "Surfistafotografo"
-    },
-    {
-     "v": "pkHBcvRuyaA",
-     "t": "Balneário Camboriú ao vivo - Avenida Atlântica",
-     "ch": "CLIMA BC Brazil"
-    },
-    {
      "v": "TvqE032FjxI",
      "t": "Bombinhas ao vivo Santa Catarina BRAZIL",
      "ch": "CLIMA BC Brazil"
     },
     {
-     "v": "WkM6SODIRx4",
-     "t": "Bombinhas ao vivo - Praia do Embrulho",
-     "ch": "CLIMA BC Brazil"
+     "v": "Tldo8RNCT-0",
+     "t": "🔴 PARAGUAI AO VIVO | CIUDAD DEL ESTE | TRÂNSITO E MOVIMENTO NA FRONTEIRA",
+     "ch": "TRANSMISSÃO AO VIVO CIDADE"
     },
     {
-     "v": "2PlUDpfW95U",
-     "t": "AEROPORTO DE GUARULHOS AO VIVO – Câmera 28 – 18/12/26 GRU/SBGR | 00h–12h",
-     "ch": "Golf Oscar Romeo® Aviação"
+     "v": "Ghb1EcQAPNU",
+     "t": "Balneário Rincão | Câmera Ao Vivo - Monitoramento Vejaomar 24horas por dia",
+     "ch": "Vejaomar"
     },
     {
-     "v": "2NcxyTo-m-w",
-     "t": "BALNEÁRIO CAMBORIÚ SC AO VIVO | PRAIA DE LARANJEIRAS – CASA DO CAMARÃO | CONEXÃODCTV",
-     "ch": "ConexãoDCTV - Oficial"
-    },
-    {
-     "v": "E3W_tfPwLPc",
-     "t": "TENÓRIO - CANTO DIREITO - UBATUBA - AO VIVO",
-     "ch": "UBACAM"
+     "v": "vyRJ3JZnUjs",
+     "t": "AEROPORTO DE GUARULHOS AO VIVO 24H SBGR - PISTA 28 COM FONIA",
+     "ch": "Aviação Guarulhos JPD"
     },
     {
      "v": "Bz9Hkrk1NcY",
@@ -87,14 +72,29 @@
      "ch": "Homes in Rio"
     },
     {
-     "v": "Nf2l84pYsCw",
-     "t": "🔴 PRAIA PORTO DE GALINHAS, BRAZIL | AO VIVO | Praia ao Vivo 24/7 | PTZ CAM | LIVE BEACH",
-     "ch": "TRANSMISSÃO AO VIVO CIDADE"
+     "v": "2NcxyTo-m-w",
+     "t": "BALNEÁRIO CAMBORIÚ SC AO VIVO | PRAIA DE LARANJEIRAS – CASA DO CAMARÃO | CONEXÃODCTV",
+     "ch": "ConexãoDCTV - Oficial"
     },
     {
-     "v": "HnD4uaw10wk",
-     "t": "🔴 Ondas em Ubatuba AGORA, 18/12 | ao vivo: Itamambuca, Praia Grande, Perequê-Açu +6",
-     "ch": "NoclickCerto.oficial"
+     "v": "ODR0wMCjBXI",
+     "t": "AEROPORTO DE GUARULHOS AO VIVO – Câmera 10L – 18/12/26 GRU/SBGR | 12h–00h",
+     "ch": "Golf Oscar Romeo® Aviação"
+    },
+    {
+     "v": "NNrAtAXuljM",
+     "t": "#2 AEROPORTO DE GUARULHOS AO VIVO 24H SBGR - PISTA 28 COM FONIA",
+     "ch": "Aviação Guarulhos JPD"
+    },
+    {
+     "v": "E3W_tfPwLPc",
+     "t": "TENÓRIO - CANTO DIREITO - UBATUBA - AO VIVO",
+     "ch": "UBACAM"
+    },
+    {
+     "v": "jKzxWzCk8F0",
+     "t": "PRAIA DE PONTA NEGRA AO VIVO! NATAL-RN - BRASIL",
+     "ch": "Live Cam Natal"
     }
    ]
   },
@@ -108,19 +108,19 @@
      "ch": "Teleport.camera"
     },
     {
+     "v": "V_I168MM-ik",
+     "t": "LIVE 🏝️ White Bay Beach Cam — Soggy Dollar and Sandcastle Hotel, Jost Van Dyke, BVI",
+     "ch": "Soggy Dollar"
+    },
+    {
+     "v": "Fp7l8XASb9Y",
+     "t": "LIVE Banzai Pipeline Surf Cam: North Shore, Oahu - Hawaii | explore.org",
+     "ch": "Explore Big Surf, Beaches and Sunsets"
+    },
+    {
      "v": "rdeoEeJ00xA",
      "t": "Beach Camera",
      "ch": "Deerfield Beach Live"
-    },
-    {
-     "v": "Thtj8Ht7Z_c",
-     "t": "Seychelles Ocean 4K (LIVE 24/7). Wild Beach & Ocean Waves Sounds. Relaxing Ocean",
-     "ch": "Luxury Island"
-    },
-    {
-     "v": "cmkAbDUEoyA",
-     "t": "Live Beach Cam Hollywood Beach Broadwalk, Florida",
-     "ch": "City of Hollywood"
     },
     {
      "v": "hm9iAviOZ20",
@@ -128,23 +128,13 @@
      "ch": "Surfline"
     },
     {
-     "v": "V_I168MM-ik",
-     "t": "LIVE 🏝️ White Bay Beach Cam — Soggy Dollar and Sandcastle Hotel, Jost Van Dyke, BVI",
-     "ch": "Soggy Dollar"
+     "v": "cmkAbDUEoyA",
+     "t": "Live Beach Cam Hollywood Beach Broadwalk, Florida",
+     "ch": "City of Hollywood"
     },
     {
-     "v": "_BMi3usEwi8",
-     "t": "Ocean Ambience 4K (LIVE 24/7). Tropical Beach & Ocean Waves Sounds. Maldives InterContinental",
-     "ch": "Luxury Island"
-    },
-    {
-     "v": "y0XPkjM9-P4",
-     "t": "LIVE - Scenic Cameras - Florida, Bahamas, Caribbean Islands and more. Even Alaska!",
-     "ch": "PTZtv"
-    },
-    {
-     "v": "xA7txncoo6o",
-     "t": "Ocean Sunset NO ADS (Live 24/7). Tropical Beach & Ocean Sounds. Félicité Island, Seychelles",
+     "v": "Thtj8Ht7Z_c",
+     "t": "Seychelles Ocean 4K (LIVE 24/7). Wild Beach & Ocean Waves Sounds. Relaxing Ocean",
      "ch": "Luxury Island"
     },
     {
@@ -153,9 +143,9 @@
      "ch": "SHOWME Caribbean"
     },
     {
-     "v": "28U-t3fA9ks",
-     "t": "🚢 Handelskade | Curacao World Heritage | LIVE Cam",
-     "ch": "SHOWME Caribbean"
+     "v": "_BMi3usEwi8",
+     "t": "Ocean Ambience 4K (LIVE 24/7). Tropical Beach & Ocean Waves Sounds. Maldives InterContinental",
+     "ch": "Luxury Island"
     },
     {
      "v": "_Zqi24i0fl4",
@@ -163,19 +153,14 @@
      "ch": "Ocean Reef Resorts"
     },
     {
-     "v": "3N3ZwIB_X4Y",
-     "t": "🔴 LIVE Crystal Bay Yacht Club Lamai | Koh Samui Beach Webcam | Thailand 24/7 | 2160p 4K",
-     "ch": "The Real Samui Webcam"
+     "v": "2wqpy036z24",
+     "t": "Beach Bar St. John Webcam",
+     "ch": "St. John USVI"
     },
     {
-     "v": "UKtfCDXhCq0",
-     "t": "Myrtle Beach Boardwalk Cam",
-     "ch": "Myrtle Beach Today"
-    },
-    {
-     "v": "vvdy20Ho7ac",
-     "t": "[LIVE] Southernmost Beach Resort Buoy Cam",
-     "ch": "Seek Key West"
+     "v": "y0XPkjM9-P4",
+     "t": "LIVE - Scenic Cameras - Florida, Bahamas, Caribbean Islands and more. Even Alaska!",
+     "ch": "PTZtv"
     },
     {
      "v": "loHbMM9JfCs",
@@ -183,14 +168,29 @@
      "ch": "SHOWME Caribbean"
     },
     {
-     "v": "s_UpggS3J9Y",
-     "t": "🚢 St Maarten LIVE Cam | Philipsburg Great Bay Beach & Cruise Port",
+     "v": "xA7txncoo6o",
+     "t": "Ocean Sunset NO ADS (Live 24/7). Tropical Beach & Ocean Sounds. Félicité Island, Seychelles",
+     "ch": "Luxury Island"
+    },
+    {
+     "v": "28U-t3fA9ks",
+     "t": "🚢 Handelskade | Curacao World Heritage | LIVE Cam",
      "ch": "SHOWME Caribbean"
+    },
+    {
+     "v": "EyBALr3Z2iw",
+     "t": "🔴 Live Now: 24/7 Napili Bay Beach in West Maui, Hawaii in 4K Ultra HD",
+     "ch": "afarTV"
     },
     {
      "v": "N5Mb2bjYwZo",
      "t": "🚢 Boardwalk | Great Bay Beach | Philipsburg | Sint Maarten | LIVE Cam",
      "ch": "SHOWME Caribbean"
+    },
+    {
+     "v": "3N3ZwIB_X4Y",
+     "t": "🔴 LIVE Crystal Bay Yacht Club Lamai | Koh Samui Beach Webcam | Thailand 24/7 | 2160p 4K",
+     "ch": "The Real Samui Webcam"
     }
    ]
   },
@@ -199,24 +199,9 @@
    "nome": "Cidades do mundo",
    "cams": [
     {
-     "v": "HPS48TMmNag",
-     "t": "Duluth Canal Cam",
-     "ch": "Duluth Harbor Cam"
-    },
-    {
-     "v": "5l07J-BrT5w",
-     "t": "🦌 Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
-     "ch": "Deer Streams"
-    },
-    {
-     "v": "F0GOOP82094",
-     "t": "Wildlife In The Forest - 24/7 LIVE 🔴 by Morten Hilmer",
-     "ch": "Nature Live Camera"
-    },
-    {
-     "v": "HfgIFGbdGJ0",
-     "t": "The World Live - Original Version | earthTV®",
-     "ch": "earthTV"
+     "v": "n4I0d44oBEs",
+     "t": "🔴LIVE 24/7 LAX Airport Action Runways 24L & 24R | LIVE Plane Spotting with ATC!",
+     "ch": "AirlineVideosLive+"
     },
     {
      "v": "huYIgYbYQgM",
@@ -224,44 +209,19 @@
      "ch": "Bryant Park NYC"
     },
     {
-     "v": "3nyPER2kzqk",
-     "t": "EarthCam Live: Dublin, Ireland",
-     "ch": "EarthCam"
-    },
-    {
-     "v": "dfVK7ld38Ys",
-     "t": "【ライブ】いまの渋谷・スクランブル交差点 ライブカメラ Shibuya Scramble Crossing - Tokyo, Japan Live Cam",
-     "ch": "FNNプライムオンライン"
-    },
-    {
      "v": "V7_orOtu-oo",
      "t": "LAS Vegas Airport LIVE 24/7 with views of 26R & 26L",
      "ch": "Flightradar24"
     },
     {
-     "v": "jLm26eRhrWg",
-     "t": "🔴 Japan Now (24/7 Live Cameras)",
-     "ch": "Earth Now"
+     "v": "3nyPER2kzqk",
+     "t": "EarthCam Live: Dublin, Ireland",
+     "ch": "EarthCam"
     },
     {
-     "v": "GJhnjzX5xYI",
-     "t": "Odaiba Live Camera - Tokyo Aqua Symphony お台場ライブカメラ東京アクアシンフォニー 4K HDR LIVE",
-     "ch": "Tokyo Views LIVE"
-    },
-    {
-     "v": "YWs0HMRVCBY",
-     "t": "🎸 BandCam LIVE 🔴 Elbo Room Dance Floor & Bands | Fort Lauderdale | Free on ElboTV.com",
-     "ch": "Elbo Room (Home of ElboTV)"
-    },
-    {
-     "v": "JkkMj6V2IJg",
-     "t": "🔴 Bryant Park LIVE 24/7 ⛸️ NYC Ice Skating Cam | Winter Village New York",
-     "ch": "Volcoholics - Wild Horizons"
-    },
-    {
-     "v": "QO-hO_kwwmY",
-     "t": "Ferry Cam - Southampton to Cowes Isle of Wight Red Funnel (Live Camera 24/7) in Stereo Sound",
-     "ch": "Solent Ships"
+     "v": "HfgIFGbdGJ0",
+     "t": "The World Live - Original Version | earthTV®",
+     "ch": "earthTV"
     },
     {
      "v": "uY29Vmpptn4",
@@ -269,9 +229,39 @@
      "ch": "Earth Now"
     },
     {
+     "v": "JkkMj6V2IJg",
+     "t": "🔴 Bryant Park LIVE 24/7 ⛸️ NYC Ice Skating Cam | Winter Village New York",
+     "ch": "Volcoholics - Wild Horizons"
+    },
+    {
+     "v": "dfVK7ld38Ys",
+     "t": "【ライブ】いまの渋谷・スクランブル交差点 ライブカメラ Shibuya Scramble Crossing - Tokyo, Japan Live Cam",
+     "ch": "FNNプライムオンライン"
+    },
+    {
+     "v": "xqdukYhcGEU",
+     "t": "EarthCam Live: New Orleans Street View",
+     "ch": "EarthCam"
+    },
+    {
      "v": "ZxCeWQ3Lcig",
      "t": "EarthCam Live: Times Square North 4K",
      "ch": "EarthCam"
+    },
+    {
+     "v": "VGnFLdQW39A",
+     "t": "🔴 24/7 NYC Live Cam | Times Square, skyline, streets, more",
+     "ch": "FOX 5 New York"
+    },
+    {
+     "v": "GJhnjzX5xYI",
+     "t": "Odaiba Live Camera - Tokyo Aqua Symphony お台場ライブカメラ東京アクアシンフォニー 4K HDR LIVE",
+     "ch": "Tokyo Views LIVE"
+    },
+    {
+     "v": "jLm26eRhrWg",
+     "t": "🔴 Japan Now (24/7 Live Cameras)",
+     "ch": "Earth Now"
     },
     {
      "v": "GLQhbRGv5qU",
@@ -279,14 +269,24 @@
      "ch": "【LIVE】東京 新宿 鉄道 ライブ Tokyo Shinjuku Live Ch"
     },
     {
-     "v": "AAlo3eCPVbk",
-     "t": "LIVE 🔴 WEBCAM from LANZAROTE AIRPORT - (Canary Islands, Spain)",
-     "ch": "LanzaroteWebcam"
+     "v": "98jOtUeM3m8",
+     "t": "🔴 Venice Beach Live Cam LIVE NOW 24/7 🌴 North Boardwalk Cam | Ocean Views & People Watching",
+     "ch": "Ready When You're Ready"
     },
     {
-     "v": "xqdukYhcGEU",
-     "t": "EarthCam Live: New Orleans Street View",
+     "v": "zMCea32gpmg",
+     "t": "EarthCam Live: Abbey Road Crossing (London, England)",
      "ch": "EarthCam"
+    },
+    {
+     "v": "ErHJBXTmm2Q",
+     "t": "【24Ｈ：LIVE】東京 新宿 歌舞伎町 交差点 ライブカメラ / Tokyo Shinjuku Kabukicho Live Camera【テイケイ屋上カメラ】 #靖国通り #４K #歌舞伎町",
+     "ch": "テイケイ公式チャンネル"
+    },
+    {
+     "v": "a1mcaV3Sf9U",
+     "t": "🔴 LIVE 24/7 Rolling Cam Venice - Live Cam in Venice Italy - Livecam en direct #venice",
+     "ch": "I Love You Venice"
     }
    ]
   },
@@ -300,44 +300,9 @@
      "ch": "Cornell Lab Bird Cams"
     },
     {
-     "v": "JtRWAKUmd2U",
-     "t": "🔴 LIVE South Africa Bird Feeder & Wildlife Cam (Hoopoes, Hornbills & More)",
-     "ch": "Bird Watching HQ"
-    },
-    {
-     "v": "y9t1g8Ike6g",
-     "t": "LIVE Bird Feeder & Wildlife Cam - Gettysburg, PA",
-     "ch": "Gettysburg LiveCam"
-    },
-    {
-     "v": "XELu3xr35aY",
-     "t": "Animal Ambassador 24/7 Live Cams - Alveus Sanctuary",
-     "ch": "Alveus"
-    },
-    {
-     "v": "9mg9PoFEX2U",
-     "t": "Sea Otter Cam | Vancouver Aquarium",
-     "ch": "Vancouver Aquarium"
-    },
-    {
-     "v": "4xaPISwTpJ8",
-     "t": "Djuma Cam Live Stream",
-     "ch": "Djuma Cam"
-    },
-    {
-     "v": "DHUnz4dyb54",
-     "t": "Tropical Reef Camera powered by EXPLORE.org",
-     "ch": "Explore Live Nature Cams"
-    },
-    {
-     "v": "HHp4rjhJsWI",
-     "t": "Moody Gardens Penguin Cam LIVE | Penguin Habitat Stream at the Aquarium in Galveston, Texas",
-     "ch": "Moody Gardens"
-    },
-    {
-     "v": "7i8ARjIeM2k",
-     "t": "Coral City Camera | Live Underwater Coral Reef Cam 24/7: Miami Ocean Wildlife Livestream",
-     "ch": "Coral Morphologic"
+     "v": "5l07J-BrT5w",
+     "t": "🦌 Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
+     "ch": "Deer Streams"
     },
     {
      "v": "eQ_foBERmzA",
@@ -345,9 +310,34 @@
      "ch": "Monterey Bay Aquarium"
     },
     {
-     "v": "xXZqU5vnEug",
-     "t": "LIVE Safari Webcam | Maasai Mara, Kenya | African Wildlife at Mara Bushtops",
-     "ch": "Bushtops Safaris"
+     "v": "UANvTm4J18M",
+     "t": "NEFL Cam 1 - Live Bald Eagle Cam",
+     "ch": "American Eagle Foundation"
+    },
+    {
+     "v": "9mg9PoFEX2U",
+     "t": "Sea Otter Cam | Vancouver Aquarium",
+     "ch": "Vancouver Aquarium"
+    },
+    {
+     "v": "y9t1g8Ike6g",
+     "t": "LIVE Bird Feeder & Wildlife Cam - Gettysburg, PA",
+     "ch": "Gettysburg LiveCam"
+    },
+    {
+     "v": "F0GOOP82094",
+     "t": "Wildlife In The Forest - 24/7 LIVE 🔴 by Morten Hilmer",
+     "ch": "Nature Live Camera"
+    },
+    {
+     "v": "w3LjpFhySTg",
+     "t": "Live Kelp Forest Cam | Monterey Bay Aquarium",
+     "ch": "Monterey Bay Aquarium"
+    },
+    {
+     "v": "pe4xqyzhrK8",
+     "t": "1 egg hatching now! | Winter Park Eagle Cam - Side Fixed Cam",
+     "ch": "Winter Park Eagle Cam"
     },
     {
      "v": "OOT6YlOYgaU",
@@ -355,9 +345,24 @@
      "ch": "Explore Live Nature Cams"
     },
     {
-     "v": "ThGtckZhldE",
-     "t": "Live Bird Feeder Cam Germany 4K 60fps | Real Binaural 3D Sound | No AI",
-     "ch": "NatureTec"
+     "v": "tEtg5Kg3voQ",
+     "t": "Live Shark Cam | Monterey Bay Aquarium",
+     "ch": "Monterey Bay Aquarium"
+    },
+    {
+     "v": "HHp4rjhJsWI",
+     "t": "Moody Gardens Penguin Cam LIVE | Penguin Habitat Stream at the Aquarium in Galveston, Texas",
+     "ch": "Moody Gardens"
+    },
+    {
+     "v": "edz0ux7JClE",
+     "t": "San Diego Web Cam Live (Rotating/Switched Feed) 4K",
+     "ch": "San Diego Web Cam"
+    },
+    {
+     "v": "DHUnz4dyb54",
+     "t": "Tropical Reef Camera powered by EXPLORE.org",
+     "ch": "Explore Live Nature Cams"
     },
     {
      "v": "abbR-Ttd-cA",
@@ -365,24 +370,19 @@
      "ch": "Monterey Bay Aquarium"
     },
     {
-     "v": "0P_LBKqVbfs",
-     "t": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org",
-     "ch": "Explore Live Nature Cams"
-    },
-    {
-     "v": "SUXPnIEpbn4",
-     "t": "Panda 24/7 HD Live At Chengdu Panda Base",
-     "ch": "iPanda"
-    },
-    {
-     "v": "tEtg5Kg3voQ",
-     "t": "Live Shark Cam | Monterey Bay Aquarium",
+     "v": "1VBPxAkaNDU",
+     "t": "Live Coral Reef Cam | Monterey Bay Aquarium",
      "ch": "Monterey Bay Aquarium"
     },
     {
-     "v": "bEmFpjwMOvs",
-     "t": "Live From Lentorre, Kenya | Live Wildlife Camera",
-     "ch": "Africam"
+     "v": "7i8ARjIeM2k",
+     "t": "Coral City Camera | Live Underwater Coral Reef Cam 24/7: Miami Ocean Wildlife Livestream",
+     "ch": "Coral Morphologic"
+    },
+    {
+     "v": "wTVDrtShk7Y",
+     "t": "Live Boreal Birds at the Ontario FeederWatch Cam! Cornell Lab | Powered by Perky-Pet",
+     "ch": "Cornell Lab Bird Cams"
     }
    ]
   },
@@ -391,24 +391,14 @@
    "nome": "Céu e espaço",
    "cams": [
     {
-     "v": "mhJRzQsLZGg",
-     "t": "Starbase Live: 24/7 Starship & Super Heavy Development From SpaceX's Boca Chica Facility",
-     "ch": "NASASpaceflight"
-    },
-    {
-     "v": "HggWKlZv9yk",
-     "t": "[V1cam] Kīlauea volcano, Hawaii (west Halemaʻumaʻu crater)",
-     "ch": "USGS"
-    },
-    {
      "v": "fO9e9jnhYK8",
      "t": "Live 4K video of Earth and space: 24/7 Livestream of Earth by Sen’s 4K video cameras on the ISS",
      "ch": "Sen"
     },
     {
-     "v": "rvtygG4n6ew",
-     "t": "Live Earthquake Monitoring | GlobalQuake",
-     "ch": "GlobalQuake"
+     "v": "wT8Zhh9MBEE",
+     "t": "Apukka Resort Live Cam Rovaniemi, Lapland by Aurora Alert Realtime",
+     "ch": "Apukka Resort Rovaniemi - Glass Igloo Hotel"
     },
     {
      "v": "tj4knR4r1UU",
@@ -416,44 +406,9 @@
      "ch": "afarTV"
     },
     {
-     "v": "gXKuUyKt8mc",
-     "t": "[V3cam] Kīlauea volcano, Hawaii (south Halemaʻumaʻu crater)",
-     "ch": "USGS"
-    },
-    {
      "v": "4QJEibrt9B8",
      "t": "International Space Station ISS Live 24/7 🌍 Earth from Space",
      "ch": "Dream Trips"
-    },
-    {
-     "v": "qkSvU9j4kqM",
-     "t": "🔴 Live Now: 24/7 Iceland Volcano Watch (Multi-cams)",
-     "ch": "afarTV"
-    },
-    {
-     "v": "cNW2nytVkfs",
-     "t": "🔴 Live Now: 24/7 Fuego Volcano Eruption in 4K Ultra HD (Guatemala)",
-     "ch": "afarTV"
-    },
-    {
-     "v": "6IaMqotNF_s",
-     "t": "🔴 Live Now: 24/7 Kilauea Volcano Livestream in Hawaii (Cam B)",
-     "ch": "afarTV"
-    },
-    {
-     "v": "FVdmnpJ2kM0",
-     "t": "🔴 Live Now: 24/7 Kilauea Volcano Watch in Hawaii (Multi-cams)",
-     "ch": "afarTV"
-    },
-    {
-     "v": "JH8npQ8FhjA",
-     "t": "[V2cam] Kīlauea volcano, Hawaii (east Halemaʻumaʻu crater)",
-     "ch": "USGS"
-    },
-    {
-     "v": "UDAZWxehMAI",
-     "t": "🔴 Live Now: 24/7 Mayon Volcano is Erupting in the Philippines in 4K Ultra-HD",
-     "ch": "afarTV"
     },
     {
      "v": "OKQEMp2555A",
@@ -466,19 +421,64 @@
      "ch": "Dream Trips"
     },
     {
-     "v": "iws3rh5vLAQ",
-     "t": "🔴 Live Now: 24/7 Kilauea Volcano Livestream in Hawaii (Cam A)",
-     "ch": "afarTV"
+     "v": "O52zDyxg5QI",
+     "t": "Fairbanks Aurora Camera powered by EXPLORE.org",
+     "ch": "Explore Northern Lights & Nature Meditation Cams"
     },
     {
-     "v": "eGWaJYQgYIE",
-     "t": "🔴 LIVE 24/7 | Global Volcano Monitoring 🌋 Multi-Camera | Etna • Kīlauea • Stromboli & More",
-     "ch": "Volcoholics - Wild Horizons"
+     "v": "jJI5w_RVGtQ",
+     "t": "Mendenhall Glacier and Mountain Goat Cam powered by EXPLORE.org",
+     "ch": "Explore Northern Lights & Nature Meditation Cams"
+    },
+    {
+     "v": "s-bNqv5Wvv4",
+     "t": "🔴 LIVE - International Space Station Real-Time Tracking | NASA Live Earth Views & Orbital Data 2026",
+     "ch": "Tomorrow Frontier"
     },
     {
      "v": "WuNSPeG_PyM",
      "t": "LIVE Earth From Space · Every Satellite in Real Time",
      "ch": "ORBITAL VIEW"
+    },
+    {
+     "v": "TAkk2B9GOmc",
+     "t": "ISS ao Vivo 24/7: NASA, Terra do Espaço, Rastreador ISS, Órbita e Auroras",
+     "ch": "Tripwebcam"
+    },
+    {
+     "v": "MYeOK93smBw",
+     "t": "Northumberland Aurora Cam LIVE Stream (Cresswell, UK)",
+     "ch": "Northumberland Astro"
+    },
+    {
+     "v": "uLgdUiT9WZQ",
+     "t": "LIVE Dumpling Mountain - Katmai National Park, Alaska Camera | explore.org",
+     "ch": "Explore Northern Lights & Nature Meditation Cams"
+    },
+    {
+     "v": "QrUisSNNwrA",
+     "t": "ISS LIVE 24/7: Earth From Space | International Space Station Live View",
+     "ch": "Dream Trips"
+    },
+    {
+     "v": "3jxKALEmiqA",
+     "t": "[4K] ISS Live: 24/7 Views of Earth & Station To Ground Comms",
+     "ch": "The Launch Pad"
+    },
+    {
+     "v": "JjV6H58JjN0",
+     "t": "Aurora Cam",
+     "ch": "Banff Sunshine Village"
+    },
+    {
+     "v": "hXR5sS9Aids",
+     "t": "LIVE Iceland NOW 🇮🇸 | 4K Aurora Borealis Real-Time Sky Camera – Iceland",
+     "ch": "Geimfarinn"
+    },
+    {
+     "v": "DUYxkExcCaU",
+     "t": "ISS LIVE 24/7 🛰️ Earth from Space | International Space Station",
+     "ch": "8K ProRes ULTRA HD"
     }
    ]
   },
@@ -487,29 +487,14 @@
    "nome": "Aeroportos, trens e portos",
    "cams": [
     {
-     "v": "Jm8wRjD3xVA",
-     "t": "Space Coast Live: 24/7 Views of NASA, SpaceX Falcon 9 Operations, and Starship Pad Construction",
-     "ch": "NASASpaceflight"
-    },
-    {
-     "v": "4XYbh4Pegzw",
-     "t": "Ashland, Virginia, USA | LIVE Train Camera (PTZ)",
-     "ch": "Virtual Railfan"
+     "v": "HPS48TMmNag",
+     "t": "Duluth Canal Cam",
+     "ch": "Duluth Harbor Cam"
     },
     {
      "v": "KzsNnyN8D_Q",
      "t": "🔴LIVE 24/7 LAX Airport Action Runways 25L & 25R | LIVE Plane Spotting with ATC!",
      "ch": "AirlineVideosLive+"
-    },
-    {
-     "v": "n4I0d44oBEs",
-     "t": "🔴LIVE 24/7 LAX Airport Action Runways 24L & 24R | LIVE Plane Spotting with ATC!",
-     "ch": "AirlineVideosLive+"
-    },
-    {
-     "v": "7xdHH9KMSVk",
-     "t": "Flagstaff, Arizona, USA | LIVE Train Camera (PTZ)",
-     "ch": "Virtual Railfan"
     },
     {
      "v": "L6eG4ahJc_Q",
@@ -522,34 +507,14 @@
      "ch": "Virtual Railfan"
     },
     {
-     "v": "ssuM6NJQ2no",
-     "t": "Horseshoe Curve – Altoona, Pennsylvania, USA | LIVE Train Camera (PTZ)",
-     "ch": "Virtual Railfan"
-    },
-    {
      "v": "fIMbMz2P7Bs",
      "t": "Revelstoke, British Columbia, Canada | LIVE Train Camera (PTZ)",
      "ch": "Virtual Railfan"
     },
     {
-     "v": "mexGMd6-8ik",
-     "t": "Fort Madison Spring Creek Model Trains Live Railcam - Fort Madison, IA #SteelHighway",
-     "ch": "Steel Highway Railcams"
-    },
-    {
-     "v": "9SLt3AT0rXk",
-     "t": "Trains in the Street at La Grange, Kentucky, USA | LIVE Train Camera (PTZ)",
+     "v": "ssuM6NJQ2no",
+     "t": "Horseshoe Curve – Altoona, Pennsylvania, USA | LIVE Train Camera (PTZ)",
      "ch": "Virtual Railfan"
-    },
-    {
-     "v": "2IQmpCXbOmM",
-     "t": "Iconic SXM Airport LIVE 24/7 • Sint Maarten Maho Beach",
-     "ch": "Flightradar24"
-    },
-    {
-     "v": "BdfqlAr_Kms",
-     "t": "🔴 LIVE 24/7 Lisbon Airport Live Cam 18.12.2026 • Plane Spotting • Direto Aeroporto Lisboa Ao Vivo",
-     "ch": "AVIAÇÃO TV"
     },
     {
      "v": "AspLvGaVG-4",
@@ -557,13 +522,38 @@
      "ch": "LIVE Trains"
     },
     {
+     "v": "mexGMd6-8ik",
+     "t": "Fort Madison Spring Creek Model Trains Live Railcam - Fort Madison, IA #SteelHighway",
+     "ch": "Steel Highway Railcams"
+    },
+    {
+     "v": "2IQmpCXbOmM",
+     "t": "Iconic SXM Airport LIVE 24/7 • Sint Maarten Maho Beach",
+     "ch": "Flightradar24"
+    },
+    {
+     "v": "4XYbh4Pegzw",
+     "t": "Ashland, Virginia, USA | LIVE Train Camera (PTZ)",
+     "ch": "Virtual Railfan"
+    },
+    {
+     "v": "7xdHH9KMSVk",
+     "t": "Flagstaff, Arizona, USA | LIVE Train Camera (PTZ)",
+     "ch": "Virtual Railfan"
+    },
+    {
      "v": "F0c2NAXxOQE",
      "t": "LIVE Rail Cam – Fostoria, Ohio | CSX (ex-B&O) | RailStream",
      "ch": "Railstream"
     },
     {
-     "v": "FHYqepozgiQ",
-     "t": "Folkston, Georgia, USA | LIVE Train Camera (Depot PTZ)",
+     "v": "9SLt3AT0rXk",
+     "t": "Trains in the Street at La Grange, Kentucky, USA | LIVE Train Camera (PTZ)",
+     "ch": "Virtual Railfan"
+    },
+    {
+     "v": "On1MRt0NqFs",
+     "t": "Galesburg, Illinois, USA | LIVE Train Camera (PTZ)",
      "ch": "Virtual Railfan"
     },
     {
@@ -572,9 +562,19 @@
      "ch": "Riviera Motel of Mackinaw City"
     },
     {
-     "v": "BDb_sSL-K5k",
-     "t": "Chesterton, Indiana, USA | LIVE Train Camera (Fixed View – East)",
-     "ch": "Virtual Railfan"
+     "v": "laKzBnfVIsQ",
+     "t": "North Platte Golden Spike Tower (West) Live Railcam - North Platte, NE #steelhighway",
+     "ch": "Steel Highway Railcams"
+    },
+    {
+     "v": "U2hp0tRcOUU",
+     "t": "LIVE 🔴 WEBCAM from Lanzarote Cruise Ship Dock - (Canary Islands, Spain)",
+     "ch": "LanzaroteWebcam"
+    },
+    {
+     "v": "QO-hO_kwwmY",
+     "t": "Ferry Cam - Southampton to Cowes Isle of Wight Red Funnel (Live Camera 24/7) in Stereo Sound",
+     "ch": "Solent Ships"
     }
    ]
   }
